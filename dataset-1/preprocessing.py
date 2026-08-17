@@ -124,4 +124,4 @@ if __name__ == "__main__":
 
     save_data(images, labels)
 
-    print("\n🎉 Module-2 Completed! You’re ready for Module-3: Model Training.")
+ 

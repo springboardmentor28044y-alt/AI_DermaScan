@@ -1,0 +1,20 @@
+# Virtual env
+.venv/
+
+# Model files
+*.h5
+*.keras
+
+# Numpy arrays
+*.npy
+
+# Dataset folders
+clear-skin/
+dark-spots/
+puffy-eyes/
+wrinkles/
+train/
+val/
+
+# Cache
+__pycache__/
